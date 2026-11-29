@@ -1,0 +1,7 @@
+{
+  "platform": "agentic-sdlc",
+  "template": "golden-path/python-api",
+  "project": "payslip-api",
+  "team": "payroll",
+  "test_command": "python -m unittest discover -s tests"
+}
