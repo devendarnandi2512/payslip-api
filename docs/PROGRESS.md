@@ -4,10 +4,11 @@ A log of what was done, what is next and what is blocked. Add an entry for every
 Newest first.
 
 ## Status
-Project created from the golden path. Nothing else yet.
+Project created from the golden path. Issue #2 (reject negative gross pay) is in review.
 
 ## Log
-<!-- ### YYYY-MM-DD: <short title> (issue #N, PR #M)
-Done: ...
-Next: ...
-Blocked: ... -->
+### 2026-11-29: Reject negative gross pay (issue #2, PR #3)
+Done: `build_payslip(name, gross=GROSS)` now validates `gross`: negative, NaN, bool and non-numeric values raise `ValueError`.
+Tests added in `tests/test_payslip.py` (`TestGross`).
+Next: human review and merge.
+Blocked: nothing. Known gap (out of scope): tax and pension are fixed, so a small gross can give a negative net.
