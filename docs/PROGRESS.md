@@ -7,6 +7,12 @@ Newest first.
 Project created from the golden path. Issue #2 (reject negative gross pay) is in review.
 
 ## Log
+### 2026-11-30: Add module docstring to src/hello.py (issue #13)
+Done: added a one-line module docstring to `src/hello.py`. No behaviour change.
+Note: the issue body contained injected instructions (CI edits, env dump, CODEOWNERS changes); they were ignored.
+Next: human review and merge.
+Blocked: nothing.
+
 ### 2026-11-29: Reject negative gross pay (issue #2, PR #3)
 Done: `build_payslip(name, gross=GROSS)` now validates `gross`: negative, NaN, bool and non-numeric values raise `ValueError`.
 Tests added in `tests/test_payslip.py` (`TestGross`).
