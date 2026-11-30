@@ -16,3 +16,7 @@ python -m unittest discover -s tests
 ```
 
 CI runs the same command on every pull request (`.github/workflows/ci.yml`).
+
+## Health endpoint
+
+payslip-api does not yet expose an HTTP health endpoint: it is a library/CLI with no web server. If a service wrapper is added, it should provide a `GET /health` endpoint returning HTTP 200 when the service is up.
