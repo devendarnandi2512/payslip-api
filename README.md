@@ -47,3 +47,5 @@ python src/blackjack_ui.py
 ```
 
 Type `H` to hit or `S` to stand. The dealer draws to 17 and stands on soft 17; blackjack pays 3:2 (no betting). Set `NO_COLOR=1` to turn off colour. The game logic is in `src/blackjack.py` and can be used without the UI.
+
+Done play Black jack, its addictive
