@@ -7,6 +7,11 @@ Newest first.
 Project created from the golden path. Issue #2 (reject negative gross pay) is in review.
 
 ## Log
+### 2026-12-01: Blackjack game (issue #18)
+Done: `src/blackjack.py` (game logic), `src/blackjack_ui.py` (terminal UI), tests in `tests/test_blackjack.py`, ADR 0001. Play with `python src/blackjack_ui.py`.
+Next: human review and merge.
+Blocked: nothing.
+
 ### 2026-12-01: Build a calculator (issue #15)
 Done: `src/calculator.py` with `add`, `subtract`, `multiply`, `divide` and input validation (`ValueError` for invalid input and division by zero). Tests in `tests/test_calculator.py`.
 Next: human review and merge.
