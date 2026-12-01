@@ -28,3 +28,12 @@ This discovers and runs every unit test under `tests/`, failing if any test fail
 ## Health endpoint
 
 payslip-api does not yet expose an HTTP health endpoint: it is a library/CLI with no web server. If a service wrapper is added, it should provide a `GET /health` endpoint returning HTTP 200 when the service is up.
+
+## Calculator
+
+`src/calculator.py` provides `add`, `subtract`, `multiply` and `divide`. Each takes two numbers and returns the result. Invalid input (non-numbers, bool, None, NaN) and division by zero raise `ValueError`.
+
+```python
+from calculator import divide
+divide(7, 2)  # 3.5
+```
