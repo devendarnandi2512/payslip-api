@@ -31,4 +31,9 @@ payslip-api does not yet expose an HTTP health endpoint: it is a library/CLI wit
 
 ## Calculator
 
-`src/calculator.py` is a library with `add`, `subtract`, `multiply` and `divide`. Invalid input (non-numeric, bool, None, NaN) and division by zero raise `ValueError`.
+`src/calculator.py` provides `add`, `subtract`, `multiply` and `divide`. Each takes two numbers and returns the result. Invalid input (non-numbers, bool, None, NaN) and division by zero raise `ValueError`.
+
+```python
+from calculator import divide
+divide(7, 2)  # 3.5
+```

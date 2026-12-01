@@ -1,33 +1,35 @@
-"""Basic calculator: add, subtract, multiply and divide."""
+"""A small calculator: add, subtract, multiply and divide."""
 
 import math
 
 
-def _check(*values):
-    for v in values:
-        if isinstance(v, bool) or not isinstance(v, (int, float)):
-            raise ValueError(f"operand must be a number, got {v!r}")
-        if isinstance(v, float) and math.isnan(v):
-            raise ValueError("operand must be a number, got NaN")
+def _check(value, label):
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise ValueError(f"{label} must be a number, got {value!r}")
+    if isinstance(value, float) and math.isnan(value):
+        raise ValueError(f"{label} must be a number, got NaN")
+    return value
 
 
 def add(a, b):
-    _check(a, b)
-    return a + b
+    """Return a + b. Raises ValueError for non-numeric or NaN input."""
+    return _check(a, "a") + _check(b, "b")
 
 
 def subtract(a, b):
-    _check(a, b)
-    return a - b
+    """Return a - b. Raises ValueError for non-numeric or NaN input."""
+    return _check(a, "a") - _check(b, "b")
 
 
 def multiply(a, b):
-    _check(a, b)
-    return a * b
+    """Return a * b. Raises ValueError for non-numeric or NaN input."""
+    return _check(a, "a") * _check(b, "b")
 
 
 def divide(a, b):
-    _check(a, b)
+    """Return a / b. Raises ValueError for invalid input or division by zero."""
+    _check(a, "a")
+    _check(b, "b")
     if b == 0:
         raise ValueError("cannot divide by zero")
     try:
