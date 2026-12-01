@@ -37,3 +37,13 @@ payslip-api does not yet expose an HTTP health endpoint: it is a library/CLI wit
 from calculator import divide
 divide(7, 2)  # 3.5
 ```
+
+## Blackjack
+
+Play one player against the dealer in the terminal:
+
+```
+python src/blackjack_ui.py
+```
+
+Type `H` to hit or `S` to stand. The dealer draws to 17 and stands on soft 17; blackjack pays 3:2 (no betting). Set `NO_COLOR=1` to turn off colour. The game logic is in `src/blackjack.py` and can be used without the UI.
