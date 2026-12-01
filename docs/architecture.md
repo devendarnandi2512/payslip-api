@@ -8,11 +8,11 @@ Keep this short and true. Update it in the same change that alters structure, in
 ## Components
 | Component | Where | Responsibility |
 |---|---|---|
-| Application code | `src/` | |
+| Application code | `src/` | `payslip.py` builds a fake payslip; `calculator.py` provides `add`, `subtract`, `multiply`, `divide` |
 | Tests | `tests/` | Unit tests, run with `python -m unittest discover -s tests` |
 
 ## Data and interfaces
-<!-- Inputs, outputs, storage, external services, public functions or endpoints. -->
+- `calculator.add/subtract/multiply/divide(a, b)`: take two real numbers, return the result, raise `ValueError` for invalid input or division by zero.
 
 ## Key decisions
 See `docs/adr/`.
